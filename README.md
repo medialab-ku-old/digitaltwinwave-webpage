@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Outdated — 더 이상 사용하지 않는 저장소입니다.**
+> 2026-12-15부터 www.digitaltwinwave.com 은 새 홈페이지(Astro) 저장소에서 배포됩니다. 이 저장소는 개편 전 홈페이지(Next.js)의 기록으로만 보관합니다.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
